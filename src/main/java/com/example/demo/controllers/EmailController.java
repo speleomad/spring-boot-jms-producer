@@ -22,7 +22,7 @@ public class EmailController {
 
     /**
      * Endpoint to trigger the email sending process.
-     * Example URL: http://localhost:8080/send?to=user@example.com&body=HelloJMS
+     * Example URL: http://localhost:8081/send?to=user@example.com&body=HelloJMS
      * * @param to   The recipient email address from the URL parameter.
      * @param body The email content from the URL parameter.
      * @return A confirmation message sent back to the browser.
